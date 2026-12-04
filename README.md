@@ -7,7 +7,7 @@
 
 `rumenx-langid` identifies the language of a text. A document that is clearly one language returns that language. When the leading languages are too close, the result is the distribution, with each language and its share.
 
-This is a beta. It needs use in real projects before a stable 0.1.0. The crate targets Rust 1.85. The same thresholds and profiles are implemented for PHP in [php-langid](https://github.com/RumenDamyanov/php-langid). Guides live in the [project wiki](https://github.com/RumenDamyanov/rust-langid/wiki).
+This is a beta. It needs use in real projects before a stable 0.1.0. The crate targets Rust 1.85. The same thresholds and profiles are implemented for PHP in [php-langid](https://github.com/RumenDamyanov/php-langid). Longer examples are on the [Examples](https://github.com/RumenDamyanov/rust-langid/wiki/Examples) wiki page.
 
 ## langid family
 
@@ -119,6 +119,13 @@ make coverage
 `make quality` checks formatting, runs Clippy with warnings denied, and runs the tests. Coverage uses `cargo-tarpaulin`. `make audit` uses `cargo-audit`.
 
 Publishing happens from a GitHub Release. The tag is `v0.1.0-beta.1` or `0.1.0-beta.1`, and the version after an optional `v` must match `Cargo.toml`. A bare tag push does not publish the crate. If the release was saved as a pre-release and the workflow did not start, open Actions, choose **Publish to crates.io**, run it from branch `master`, and enter that tag.
+
+## Guides
+
+- [Examples](https://github.com/RumenDamyanov/rust-langid/wiki/Examples) — index modes, a directory report, HTML, an allow-list, basis points, and a wider margin
+- [Configuration](https://github.com/RumenDamyanov/rust-langid/wiki/Configuration)
+- [Files](https://github.com/RumenDamyanov/rust-langid/wiki/Files)
+- [Quick-Start](https://github.com/RumenDamyanov/rust-langid/wiki/Quick-Start)
 
 ## License
 
