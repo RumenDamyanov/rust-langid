@@ -453,3 +453,63 @@ fn script_of(cp: u32) -> Option<&'static str> {
     }
     None
 }
+
+#[cfg(test)]
+mod coverage_tests {
+    use super::{Word, allocate, apportion, majority_script, priority, trigram_counts};
+    use std::collections::HashMap;
+
+    #[test]
+    fn apportion_skips_an_empty_tally_and_a_zero_count() {
+        assert!(apportion(&HashMap::new(), 100).is_empty());
+        let mut counts = HashMap::new();
+        counts.insert("en".to_owned(), 0);
+        counts.insert("fr".to_owned(), 4);
+        assert_eq!(apportion(&counts, 100), vec![("fr".to_owned(), 100)]);
+    }
+
+    #[test]
+    fn guards_around_empty_words_marks_and_zero_weights() {
+        assert!(
+            trigram_counts(&[Word {
+                text: String::new(),
+                sentence: false,
+            }])
+            .is_empty()
+        );
+        assert!(
+            majority_script(&[Word {
+                text: "\u{0301}".to_owned(),
+                sentence: false,
+            }])
+            .is_none()
+        );
+        assert_eq!(allocate(0, &[1]), vec![0]);
+        assert!(allocate(5, &[]).is_empty());
+        assert_eq!(allocate(5, &[0]), vec![0]);
+    }
+
+    #[test]
+    fn every_script_has_a_priority() {
+        for script in [
+            "Latin",
+            "Cyrillic",
+            "Greek",
+            "Arabic",
+            "Hebrew",
+            "Devanagari",
+            "Bengali",
+            "Thai",
+            "Han",
+            "Japanese",
+            "Hangul",
+            "Georgian",
+            "Armenian",
+            "Other",
+        ] {
+            let _rank = priority(script);
+        }
+        assert_eq!(priority("Other"), 99);
+        assert_eq!(priority("Latin"), 0);
+    }
+}

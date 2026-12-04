@@ -24,16 +24,7 @@ pub(crate) fn model() -> &'static Model {
 
 impl Model {
     fn load() -> Self {
-        let mut casefold = HashMap::new();
-        for line in CASEFOLD.lines() {
-            if line.is_empty() {
-                continue;
-            }
-            let (from, to) = line.split_once('\t').expect("casefold row");
-            let from = u32::from_str_radix(from, 16).expect("casefold source");
-            let to = u32::from_str_radix(to, 16).expect("casefold target");
-            casefold.insert(from, to);
-        }
+        let casefold = parse_casefold(CASEFOLD);
 
         let mut profiles = Vec::new();
         for line in PROFILES.lines() {
@@ -57,5 +48,30 @@ impl Model {
         }
 
         Self { casefold, profiles }
+    }
+}
+
+fn parse_casefold(text: &str) -> HashMap<u32, u32> {
+    let mut casefold = HashMap::new();
+    for line in text.lines() {
+        if line.is_empty() {
+            continue;
+        }
+        let (from, to) = line.split_once('\t').expect("casefold row");
+        let from = u32::from_str_radix(from, 16).expect("casefold source");
+        let to = u32::from_str_radix(to, 16).expect("casefold target");
+        casefold.insert(from, to);
+    }
+    casefold
+}
+
+#[cfg(test)]
+mod tests {
+    use super::parse_casefold;
+
+    #[test]
+    fn blank_casefold_rows_are_skipped() {
+        let map = parse_casefold("\n0041\t0061\n");
+        assert_eq!(map.get(&0x41), Some(&0x61));
     }
 }

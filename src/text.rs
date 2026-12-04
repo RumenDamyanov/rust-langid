@@ -417,3 +417,14 @@ fn find_slice(bytes: &[u8], from: usize, needle: &[u8]) -> Option<usize> {
         .position(|window| window == needle)
         .map(|pos| from + pos)
 }
+
+#[cfg(test)]
+mod coverage_tests {
+    use super::find_slice;
+
+    #[test]
+    fn an_empty_search_does_not_match() {
+        assert!(find_slice(b"abc", 0, b"").is_none());
+        assert!(find_slice(b"abc", 3, b"a").is_none());
+    }
+}

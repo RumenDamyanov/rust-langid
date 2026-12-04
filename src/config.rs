@@ -137,21 +137,21 @@ impl DetectorConfig {
 
     /// Set the minimum share in basis points.
     pub fn with_min_share(mut self, basis_points: u32) -> Result<Self, Error> {
-        assert_range(basis_points, 0, 10_000, "min_share")?;
+        assert_range(basis_points, "min_share must be between 0 and 10000")?;
         self.min_share = basis_points;
         Ok(self)
     }
 
     /// Set the minimum lead in basis points.
     pub fn with_min_margin(mut self, basis_points: u32) -> Result<Self, Error> {
-        assert_range(basis_points, 0, 10_000, "min_margin")?;
+        assert_range(basis_points, "min_margin must be between 0 and 10000")?;
         self.min_margin = basis_points;
         Ok(self)
     }
 
     /// Set the noise floor in basis points.
     pub fn with_noise_floor(mut self, basis_points: u32) -> Result<Self, Error> {
-        assert_range(basis_points, 0, 10_000, "noise_floor")?;
+        assert_range(basis_points, "noise_floor must be between 0 and 10000")?;
         self.noise_floor = basis_points;
         Ok(self)
     }
@@ -251,14 +251,9 @@ impl DetectorConfig {
     }
 }
 
-fn assert_range(value: u32, min: u32, max: u32, name: &'static str) -> Result<(), Error> {
-    if value < min || value > max {
-        return Err(Error::InvalidConfig(match name {
-            "min_share" => "min_share must be between 0 and 10000",
-            "min_margin" => "min_margin must be between 0 and 10000",
-            "noise_floor" => "noise_floor must be between 0 and 10000",
-            _ => "value is out of range",
-        }));
+fn assert_range(value: u32, message: &'static str) -> Result<(), Error> {
+    if value > 10_000 {
+        return Err(Error::InvalidConfig(message));
     }
     Ok(())
 }

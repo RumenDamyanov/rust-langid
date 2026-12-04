@@ -234,7 +234,13 @@ fn rejects_short_text_and_invalid_config() {
             .reason(),
         "text_too_short"
     );
-    assert!(DetectorConfig::new().with_min_share(10_001).is_err());
+    assert_eq!(
+        DetectorConfig::new()
+            .with_min_share(10_001)
+            .expect_err("share")
+            .reason(),
+        "invalid_config"
+    );
     assert!(DetectorConfig::new().with_chunk_chars(19).is_err());
     assert!(DetectorConfig::new().with_min_chunk_letters(0).is_err());
     assert!(DetectorConfig::new().with_min_chunk_letters(281).is_err());
