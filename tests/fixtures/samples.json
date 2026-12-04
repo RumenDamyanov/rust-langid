@@ -1,0 +1,106 @@
+{
+  "paragraphs": {
+    "en": "The library reads each file and estimates which language the text is written in. A short quotation in another language should not change the result when the rest of the document is consistent. This paragraph talks about files, directories, and a configuration option that returns several languages when the split is too close to call.",
+    "bg": "Библиотеката чете съдържанието на всеки файл и определя на какъв език е написан текстът. Кратък цитат на друг език не бива да променя резултата, когато останалата част от документа е последователна. Този абзац описва файлове, папки и настройка, която връща няколко езика, ако разликата е твърде малка.",
+    "fr": "La bibliothèque lit le contenu de chaque fichier et estime la langue du texte. Une courte citation dans une autre langue ne doit pas changer le résultat lorsque le reste du document est clair. Ce paragraphe parle de fichiers, de dossiers et d'une option qui renvoie plusieurs langues lorsque l'écart est trop faible.",
+    "sv": "Biblioteket läser innehållet i varje fil och uppskattar vilket språk texten är skriven på. Ett kort citat på ett annat språk ska inte ändra resultatet när resten av dokumentet är tydligt. Det här stycket handlar om filer, mappar och en inställning som ger flera språk när skillnaden är för liten.",
+    "de": "Die Bibliothek liest den Inhalt jeder Datei und schätzt, in welcher Sprache der Text geschrieben ist. Ein kurzes Zitat in einer anderen Sprache darf das Ergebnis nicht ändern, wenn der übrige Text eindeutig ist. Dieser Absatz beschreibt Dateien, Ordner und eine Einstellung, die mehrere Sprachen zurückgibt, wenn der Abstand zu klein ist."
+  },
+  "quote_fr": "Comme on dit en français, moins on parle, mieux on se porte.",
+  "basis": {
+    "en": [
+      [
+        "en",
+        10000
+      ]
+    ],
+    "bg": [
+      [
+        "bg",
+        5968
+      ],
+      [
+        "mk",
+        2903
+      ],
+      [
+        "sr",
+        1129
+      ]
+    ],
+    "fr": [
+      [
+        "fr",
+        10000
+      ]
+    ],
+    "sv": [
+      [
+        "sv",
+        8395
+      ],
+      [
+        "nb",
+        1605
+      ]
+    ],
+    "de": [
+      [
+        "de",
+        10000
+      ]
+    ],
+    "quote": [
+      [
+        "en",
+        7508
+      ],
+      [
+        "fr",
+        2492
+      ]
+    ],
+    "half": [
+      [
+        "en",
+        5159
+      ],
+      [
+        "fr",
+        4841
+      ]
+    ],
+    "four": [
+      [
+        "de",
+        2644
+      ],
+      [
+        "en",
+        2607
+      ],
+      [
+        "fr",
+        2445
+      ],
+      [
+        "sv",
+        1934
+      ],
+      [
+        "nb",
+        370
+      ]
+    ]
+  },
+  "decisive": {
+    "en": true,
+    "bg": true,
+    "fr": true,
+    "sv": true,
+    "de": true,
+    "quote": true,
+    "half": false,
+    "four": false
+  }
+}
