@@ -1,6 +1,8 @@
 # rumenx-langid
 
 [![CI](https://github.com/RumenDamyanov/rust-langid/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/rust-langid/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/RumenDamyanov/rust-langid/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/rust-langid/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/rust-langid/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/rust-langid/actions/workflows/dependabot/dependabot-updates)
 [![codecov](https://codecov.io/gh/RumenDamyanov/rust-langid/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/rust-langid)
 [![crates.io](https://img.shields.io/crates/v/rumenx-langid.svg)](https://crates.io/crates/rumenx-langid)
 [![docs.rs](https://docs.rs/rumenx-langid/badge.svg)](https://docs.rs/rumenx-langid)
