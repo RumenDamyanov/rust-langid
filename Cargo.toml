@@ -22,6 +22,7 @@ include = [
     "/CODE_OF_CONDUCT.md",
     "/CONTRIBUTING.md",
     "/SECURITY.md",
+    "/FUNDING.md",
     "/Makefile",
 ]
 

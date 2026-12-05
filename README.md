@@ -129,6 +129,10 @@ Publishing happens from a GitHub Release. The tag is `v0.1.0-beta.1` or `0.1.0-b
 - [Files](https://github.com/RumenDamyanov/rust-langid/wiki/Files)
 - [Quick-Start](https://github.com/RumenDamyanov/rust-langid/wiki/Quick-Start)
 
+## Funding
+
+[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/RumenX/donate)
+
 ## License
 
 MIT. See [LICENSE.md](LICENSE.md).
