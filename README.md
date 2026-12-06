@@ -27,11 +27,11 @@ This is a beta. It needs use in real projects before a stable 0.1.0. The crate t
 - [rust-geolocation](https://github.com/RumenDamyanov/rust-geolocation) — Cloudflare country headers and language choice
 - [rust-chatbot](https://github.com/RumenDamyanov/rust-chatbot) — conversation state and a model trait
 
-## Same rules as the PHP package
+## Same rules as the PHP and Go packages
 
 Method names use snake case. Invalid numbers return `Result` because Rust setters cannot throw. `detect_directory` takes the recursive flag explicitly. `true` walks subdirectories.
 
-`outcome()` is `Outcome::Language("en")` or `Outcome::Distribution(Indexed::...)`. The PHP package returns the code string or the array directly.
+`outcome()` is `Outcome::Language("en")` or `Outcome::Distribution(Indexed::...)`. The PHP package returns the code string or the array directly. The Go module returns `Outcome` with `Decisive()` and `Code()`.
 
 The score is the ranked character-trigram distance from Cavnar & Trenkle (1994), the method used by PEAR `Text_LanguageDetect`. Chunks vote by letter count. The decisive check uses basis points: the top share must reach **5500** (55%) and lead by **1500** (15 points). Percent values are rounded afterwards with the largest-remainder method.
 
