@@ -9,10 +9,11 @@
 
 `rumenx-langid` identifies the language of a text. A document that is clearly one language returns that language. When the leading languages are too close, the result is the distribution, with each language and its share.
 
-This is a beta. It needs use in real projects before a stable 0.1.0. The crate targets Rust 1.85. The same thresholds and profiles are implemented for PHP in [php-langid](https://github.com/RumenDamyanov/php-langid). Longer examples are on the [Examples](https://github.com/RumenDamyanov/rust-langid/wiki/Examples) wiki page.
+This is a beta. It needs use in real projects before a stable 0.1.0. The crate targets Rust 1.85. The same thresholds and profiles are implemented for PHP in [php-langid](https://github.com/RumenDamyanov/php-langid) and for Go in [go-langid](https://github.com/RumenDamyanov/go-langid). Longer examples are on the [Examples](https://github.com/RumenDamyanov/rust-langid/wiki/Examples) wiki page.
 
 ## langid family
 
+- [go-langid](https://github.com/RumenDamyanov/go-langid) — Go 1.25+
 - [php-langid](https://github.com/RumenDamyanov/php-langid) — PHP 8.3+
 - [rust-langid](https://github.com/RumenDamyanov/rust-langid) — this crate
 
