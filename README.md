@@ -9,7 +9,7 @@
 
 `rumenx-langid` identifies the language of a text. A document that is clearly one language returns that language. When the leading languages are too close, the result is the distribution, with each language and its share.
 
-This is a beta. It needs use in real projects before a stable 0.1.0. The crate targets Rust 1.85. The same thresholds and profiles are implemented for PHP in [php-langid](https://github.com/RumenDamyanov/php-langid) and for Go in [go-langid](https://github.com/RumenDamyanov/go-langid). Longer examples are on the [Examples](https://github.com/RumenDamyanov/rust-langid/wiki/Examples) wiki page.
+The crate targets Rust 1.85. The same thresholds and profiles are implemented for PHP in [php-langid](https://github.com/RumenDamyanov/php-langid) and for Go in [go-langid](https://github.com/RumenDamyanov/go-langid). Longer examples are on the [Examples](https://github.com/RumenDamyanov/rust-langid/wiki/Examples) wiki page.
 
 ## langid family
 
@@ -39,11 +39,15 @@ Profiles for 52 languages come from public-domain Universal Declaration of Human
 
 ## Install
 
-`0.1.0-beta.1` is a prerelease. `cargo add rumenx-langid` will not select it. Pin the beta:
+Rust 1.85 or newer.
+
+```bash
+cargo add rumenx-langid
+```
 
 ```toml
 [dependencies]
-rumenx-langid = "0.1.0-beta.1"
+rumenx-langid = "0.1.0"
 ```
 
 ## A file
@@ -121,7 +125,7 @@ make coverage
 
 `make quality` checks formatting, runs Clippy with warnings denied, and runs the tests. Coverage uses `cargo-tarpaulin`. `make audit` uses `cargo-audit`.
 
-Publishing happens from a GitHub Release. The tag is `v0.1.0-beta.1` or `0.1.0-beta.1`, and the version after an optional `v` must match `Cargo.toml`. A bare tag push does not publish the crate. If the release was saved as a pre-release and the workflow did not start, open Actions, choose **Publish to crates.io**, run it from branch `master`, and enter that tag.
+Publishing happens from a GitHub Release. The tag is `v0.1.0` or `0.1.0`, and the version after an optional `v` must match `Cargo.toml`. A bare tag push does not publish the crate. If the release was saved as a pre-release and the workflow did not start, open Actions, choose **Publish to crates.io**, run it from branch `master`, and enter that tag.
 
 ## Guides
 

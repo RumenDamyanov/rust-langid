@@ -34,7 +34,7 @@ dependencies = [
 
 [[package]]
 name = "rumenx-langid"
-version = "0.1.0-beta.1"
+version = "0.1.0"
 dependencies = [
  "serde",
  "serde_json",

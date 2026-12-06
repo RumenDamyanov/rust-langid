@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.0 - 2026-12-06
+
+First stable release. Detection behavior matches `0.1.0-beta.1`.
+
+- The public API, thresholds, profiles, and shared sample results are unchanged.
+- The README names the Go module `go.rumenx.com/langid` beside the PHP package.
+- Donations are listed on Liberapay only.
+- `unicode-normalization` is 0.1.26.
+
 ## 0.1.0-beta.1
 
 First beta of `rumenx-langid`.

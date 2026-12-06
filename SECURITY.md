@@ -4,7 +4,7 @@
 
 | Version | Rust | Supported |
 | --- | --- | --- |
-| 0.1.0-beta.1 | 1.85+ | Yes |
+| 0.1.x | 1.85+ | Yes |
 
 ## What this crate reads
 
